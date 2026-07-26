@@ -1,0 +1,11 @@
+yt-dlp>=2024.12.23
+faster-whisper>=1.1.0
+modelscope>=1.22.0
+transformers>=4.46.0
+accelerate>=1.0.0
+torch>=2.2.0
+gradio>=5.0.0
+rich>=13.9.0
+click>=8.1.0
+sentencepiece>=0.2.0
+protobuf>=5.0.0

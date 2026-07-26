@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Video Summarizer specific
+.DS_Store
+data/
+cache/
+models/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+outputs/
+.gradio/
